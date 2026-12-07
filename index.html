@@ -39,12 +39,14 @@ textarea{min-height:130px;resize:vertical}
 header,main,footer{padding:18px}
 .hero{padding:40px 0}
 }
+
+header{gap:20px}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#ddd;text-decoration:none;font-size:14px}nav a:hover{color:#ff6464}.hero{background:radial-gradient(ellipse at 90% 20%,#42191e 0,transparent 65%);padding:80px 24px;border-radius:12px}.hero p{max-width:740px;color:#ccc}.secondary{background:transparent!important;border:1px solid #a94b51!important;margin:8px}.section-label{color:#ff6464;font-size:13px;letter-spacing:2px;text-transform:uppercase}.card h3{margin-top:0}.card{background:linear-gradient(145deg,#242424,#191919)}.steps{counter-reset:step}.steps .card:before{counter-increment:step;content:'0' counter(step);font-size:32px;font-weight:800;color:#ff6464}.sector{display:flex;flex-wrap:wrap;gap:10px}.sector span{border:1px solid #555;padding:10px 15px;border-radius:5px;background:#1b1b1b}.cta:hover,button:hover{filter:brightness(1.15)}button:disabled{opacity:.6}.contact-strip{border-left:4px solid #c51d29;padding:20px;background:#1c1c1c}.hero h1{max-width:800px}select{display:block;width:100%;background:#151515;border:1px solid #555;border-radius:6px;color:#fff;padding:13px;margin-top:6px;font:inherit}@media(max-width:600px){.hero{padding:35px 15px}nav{gap:10px}.secondary{margin-left:0}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="brand"><b>FEGE</b> PAZARLAMA</div>
+<div class="brand"><b>FEGE</b> PAZARLAMA</div><nav aria-label="Navigation"><a href="#services"><span data-lang="tr">Hizmetler</span><span data-lang="en">Services</span></a><a href="#sectors"><span data-lang="tr">Sektörler</span><span data-lang="en">Industries</span></a><a href="#partners"><span data-lang="tr">İş birliği</span><span data-lang="en">Partnership</span></a><a href="#contact"><span data-lang="tr">İletişim</span><span data-lang="en">Contact</span></a></nav>
 <div>
 <button onclick="document.documentElement.lang='tr'">TR</button>
 <button onclick="document.documentElement.lang='en'">EN</button>
@@ -57,37 +59,19 @@ header,main,footer{padding:18px}
 <div data-lang="tr">
 <h1>Doğru talep. Doğru tedarikçi.</h1>
 <p>Türkiye merkezli bağımsız ticaret ve tedarik aracılığı. Kurumsal alıcıları ihtiyaçlarına uygun üreticilerle buluşturmayı hedefliyoruz.</p>
-<a class="cta" href="#inquiry">Ürün talebinizi iletin</a>
+<a class="cta" href="#inquiry">Ürün talebinizi iletin</a><a class="cta secondary" href="#partners">İş ortağımız olun</a>
 </div>
 <div data-lang="en">
 <h1>The right demand. The right supplier.</h1>
 <p>Independent trade and sourcing services based in Türkiye. We aim to connect business buyers with manufacturers suited to their procurement needs.</p>
-<a class="cta" href="#inquiry">Send your inquiry</a>
+<a class="cta" href="#inquiry">Send your inquiry</a><a class="cta secondary" href="#partners">Become a partner</a>
 </div>
 </section>
 
-<section data-lang="tr">
-<h2>Hizmetlerimiz</h2>
-<div class="cards">
-<div class="card"><h3>Tedarik araştırması</h3>Ürün, miktar ve teknik şartlara göre uygun üretici araştırması.</div>
-<div class="card"><h3>B2B iş birliği</h3>Alıcı ve tedarikçi arasında ticari iletişim ve koordinasyon.</div>
-<div class="card"><h3>Uluslararası ticaret</h3>Farklı sektörlerde talep odaklı ticari fırsatların değerlendirilmesi.</div>
-</div>
-<h2>Nasıl çalışıyoruz?</h2>
-<p>Talebi öğrenir, uygun tedarikçileri araştırır ve tarafların mutabakatıyla ticari görüşmeleri destekleriz. Üretici veya stok sahibi olduğumuzu iddia etmiyoruz.</p>
-</section>
-
-<section data-lang="en">
-<h2>Our services</h2>
-<div class="cards">
-<div class="card"><h3>Supplier sourcing</h3>Manufacturer research based on product specifications and quantities.</div>
-<div class="card"><h3>B2B cooperation</h3>Commercial communication and coordination between buyers and suppliers.</div>
-<div class="card"><h3>International trade</h3>Demand-driven business opportunities across multiple industries.</div>
-</div>
-<h2>How we work</h2>
-<p>We assess requirements, research suitable suppliers and support commercial discussions subject to mutual agreement. We do not claim to manufacture or hold inventory.</p>
-</section>
-
+<section id="services"><div data-lang="tr"><h2>Hizmetlerimiz</h2><div class="cards"><div class="card"><h3>Uluslararası tedarik</h3><p>Ürün, miktar ve teknik şartlara uygun üretici araştırması.</p></div><div class="card"><h3>B2B eşleştirme</h3><p>Kurumsal alıcılar ile üreticiler arasında ticari iletişim.</p></div><div class="card"><h3>Ticari temsilcilik</h3><p>Yeni pazarlarda iş ortaklığı ve satış fırsatlarının araştırılması.</p></div><div class="card"><h3>Fason üretim</h3><p>Özel üretim ve private label taleplerinin değerlendirilmesi.</p></div><div class="card"><h3>Stok fazlası</h3><p>İhracat fazlası ve atıl stoklar için alıcı araştırması.</p></div><div class="card"><h3>Ticari koordinasyon</h3><p>Tarafların mutabakatıyla teklif ve görüşmelerin koordinasyonu.</p></div></div></div><div data-lang="en"><h2>Our services</h2><div class="cards"><div class="card"><h3>Global sourcing</h3><p>Supplier research based on specifications and quantities.</p></div><div class="card"><h3>B2B matching</h3><p>Commercial communication between business buyers and manufacturers.</p></div><div class="card"><h3>Commercial representation</h3><p>Exploring partnerships and sales opportunities in new markets.</p></div><div class="card"><h3>Contract manufacturing</h3><p>Evaluating custom manufacturing and private label requests.</p></div><div class="card"><h3>Surplus stock</h3><p>Buyer research for excess inventory and export surplus.</p></div><div class="card"><h3>Trade coordination</h3><p>Supporting quotations and discussions subject to mutual agreement.</p></div></div></div></section>
+<section id="sectors"><div data-lang="tr"><h2>Faaliyet sektörlerimiz</h2><p>Talep odaklı çalışıyoruz; sektörler aşağıdaki örneklerle sınırlı değildir.</p><div class="sector"><span>Makine ve ekipman</span><span>Metal ve hırdavat</span><span>Plastik ve ambalaj</span><span>İnşaat malzemeleri</span><span>Kozmetik ve kişisel bakım</span><span>Tekstil</span><span>Otel ve restoran tedariki</span><span>Diğer sektörler</span></div></div><div data-lang="en"><h2>Industries</h2><p>Our demand-driven approach is not limited to the sectors below.</p><div class="sector"><span>Machinery & equipment</span><span>Metals & hardware</span><span>Plastics & packaging</span><span>Construction materials</span><span>Cosmetics & personal care</span><span>Textiles</span><span>Hospitality supplies</span><span>Other industries</span></div></div></section>
+<section id="partners"><div data-lang="tr"><h2>Birlikte çalışalım</h2><div class="cards"><div class="card"><h3>Alıcılar için</h3><p>İhtiyacınız olan ürünü, miktarı ve teslimat şartlarını iletin. <a href="#inquiry" onclick="chooseType('buyer')">Ürün talebi oluşturun</a>.</p></div><div class="card"><h3>Üreticiler ve tedarikçiler için</h3><p>Ürün portföyünüzü, kapasitenizi veya stok fazlanızı tanıtın. <a href="#inquiry" onclick="chooseType('supplier')">İş birliği başvurusu yapın</a>.</p></div></div></div><div data-lang="en"><h2>Work with us</h2><div class="cards"><div class="card"><h3>For buyers</h3><p>Share your product, quantity and delivery requirements. <a href="#inquiry" onclick="chooseType('buyer')">Submit a buying inquiry</a>.</p></div><div class="card"><h3>For manufacturers and suppliers</h3><p>Introduce your product range, capacity or surplus inventory. <a href="#inquiry" onclick="chooseType('supplier')">Submit a partnership inquiry</a>.</p></div></div></div></section>
+<section id="process"><div data-lang="tr"><h2>Nasıl çalışıyoruz?</h2><div class="steps"><div class="cards"><div class="card"><h3>Talep</h3><p>İhtiyaç ve teknik şartları öğreniriz.</p></div><div class="card"><h3>Araştırma</h3><p>Uygun ticari tarafları araştırırız.</p></div><div class="card"><h3>Mutabakat</h3><p>İş birliği şartlarını yazılı olarak netleştiririz.</p></div><div class="card"><h3>Koordinasyon</h3><p>Tarafların ticari görüşmelerini destekleriz.</p></div></div></div><p class="contact-strip">Bağımsız ticaret ve tedarik aracılığı yapıyoruz. Üretici veya stok sahibi olduğumuzu iddia etmiyoruz. Satış ve teslimat şartları tarafların anlaşmasına bağlıdır.</p></div><div data-lang="en"><h2>How we work</h2><div class="steps"><div class="cards"><div class="card"><h3>Requirements</h3><p>Understand the needs and specifications.</p></div><div class="card"><h3>Research</h3><p>Identify suitable commercial counterparts.</p></div><div class="card"><h3>Agreement</h3><p>Clarify cooperation terms in writing.</p></div><div class="card"><h3>Coordination</h3><p>Support commercial discussions.</p></div></div></div><p class="contact-strip">We provide independent trade and sourcing services. We do not claim to manufacture or hold inventory. Sales and delivery terms are subject to agreement between the parties.</p></div></section>
 <section class="card" id="inquiry">
 <h2 data-lang="tr">Ürün Talep Formu</h2>
 <h2 data-lang="en">Product Inquiry Form</h2>
@@ -98,7 +82,7 @@ header,main,footer{padding:18px}
 <form id="inquiryForm" action="https://formspree.io/f/xyejyryz" method="POST">
 <input type="hidden" name="_subject" value="FEGE PAZARLAMA - New Product Inquiry">
 
-<div class="form-grid">
+<div class="form-grid"><label class="full"><span data-lang="tr">Başvuru türü</span><span data-lang="en">Inquiry type</span><select name="inquiry_type" id="inquiryType"><option value="buyer">Alıcı / Buyer</option><option value="supplier">Üretici veya tedarikçi / Manufacturer or supplier</option><option value="surplus">Stok fazlası / Surplus stock</option><option value="other">Diğer / Other</option></select></label>
 
 <label>
 <span data-lang="tr">Firma adı *</span>
@@ -131,14 +115,14 @@ header,main,footer{padding:18px}
 </label>
 
 <label>
-<span data-lang="tr">Talep edilen ürün *</span>
-<span data-lang="en">Required product *</span>
+<span data-lang="tr">Ürün / ürün grubu *</span>
+<span data-lang="en">Product / product category *</span>
 <input type="text" name="product" required>
 </label>
 
 <label>
-<span data-lang="tr">Sipariş miktarı *</span>
-<span data-lang="en">Order quantity *</span>
+<span data-lang="tr">Sipariş miktarı / kapasite *</span>
+<span data-lang="en">Order quantity / capacity *</span>
 <input type="text" name="quantity" required>
 </label>
 
@@ -172,7 +156,7 @@ Your information is transmitted to FEGE PAZARLAMA via Formspree to evaluate your
 </form>
 </section>
 
-<section class="card">
+<section class="card" id="contact">
 <h2 data-lang="tr">İletişim ve iş birliği</h2>
 <h2 data-lang="en">Contact &amp; cooperation</h2>
 <p>Gökmen Çekici · FEGE PAZARLAMA<br>
@@ -188,6 +172,7 @@ Adana, Türkiye<br>
 <footer>© 2026 FEGE PAZARLAMA · International Trade &amp; Sourcing</footer>
 
 <script>
+function chooseType(type){document.getElementById("inquiryType").value=type;}
 const form = document.getElementById('inquiryForm');
 const status = document.getElementById('status');
 const submitButton = form.querySelector('button[type="submit"]');
